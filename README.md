@@ -1,2 +1,3 @@
 # Weather-Search-
-Weather search web app
+Weather Forecast
+Get real-time weather information for any city
